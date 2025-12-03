@@ -20,6 +20,8 @@ My name is Emily Kuang. I am a senior biology major and psychology minor at the 
 
 ![Life Science Labs](images/biology.png){width="1000"}
 
-## Lab 7
+## Labs
 
 [Lab 7](Lab%207.html)
+
+[Lab 13](Lab%2013.html)
